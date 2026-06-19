@@ -36,7 +36,7 @@ export default function AboutTab({ character }: AboutTabProps) {
     >
       {/* Name + title */}
       <div>
-        <h2 className="text-3xl font-bold text-white">Durga Prasanna Kuchipudi</h2>
+        <h2 className="text-3xl font-bold text-white">Durga Pravallika Kuchipudi</h2>
         <p className="text-gray-400 mt-1 text-lg">
           Business Intelligence Analyst · Applied AI Engineer · Builder of Things That Actually Ship
         </p>

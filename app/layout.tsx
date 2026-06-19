@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Portfolio Quest — Durga Prasanna Kuchipudi",
+  title: "Portfolio Quest — Durga Pravallika Kuchipudi",
   description:
     "AI Engineer · BI Analyst · Builder of Things That Actually Ship. MS Applied Data Science, GPA 3.9. Production healthcare AI in HIPAA environments.",
 };

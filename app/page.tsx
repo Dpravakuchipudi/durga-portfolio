@@ -58,7 +58,7 @@ export default function BootScreen() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.28, duration: 0.5 }}
           >
-            Durga Prasanna Kuchipudi —{' '}
+            Durga Pravallika Kuchipudi —{' '}
             <span className="text-white">AI Engineer · BI Analyst · Builder of Things That Actually Ship</span>
           </motion.p>
         </div>
